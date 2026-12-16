@@ -7,7 +7,7 @@ TypeScript, ready to deploy on [StackBlaze](https://www.stackblaze.com) as a sta
 src/App.vue      the app
 src/main.ts      mounts the app
 src/style.css    the styles
-public/          files served as they are (logo, fireworks.js)
+public/          files served as they are (logo, confetti.js)
 ```
 
 ## Run it locally
@@ -26,10 +26,10 @@ npm run build      # builds the app into dist/
    serves `dist/`, and sends unknown paths to `index.html` so client-side routes work.
    Every push redeploys it.
 
-## The fireworks
+## The confetti
 
-The page fires fireworks when it opens and wherever you click, unless the visitor prefers reduced
-motion. To remove them, delete `public/fireworks.js` and the `<script>` tag in `index.html` that loads it.
+The page throws confetti when it opens and wherever you click, unless the visitor prefers reduced
+motion. To remove them, delete `public/confetti.js` and the `<script>` tag in `index.html` that loads it.
 
 ## License
 
