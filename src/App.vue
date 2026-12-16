@@ -1,27 +1,30 @@
-<script setup lang="ts">
-import { ref } from 'vue'
-
-const count = ref(0)
-</script>
-
 <template>
-  <main>
-    <h1>Your Vue app is live</h1>
-    <p>Built with Vue and Vite, served by StackBlaze.</p>
-    <p>Edit <code>src/App.vue</code>, push to GitHub, and it redeploys.</p>
-    <button type="button" @click="count++">Clicked {{ count }} times</button>
+  <main class="page">
+    <img class="logo" src="/logo.svg" alt="StackBlaze" width="76" height="76" />
+    <div class="badge">Vue + Vite · live on StackBlaze</div>
+    <h1>Your app is live.</h1>
+    <p class="lead">Deployed on StackBlaze and served as static files over HTTPS.</p>
+    <p class="hint">Click anywhere to celebrate.</p>
+    <ol class="steps">
+      <li>
+        <span class="step-number">1</span>
+        <h2>Edit</h2>
+        <p>Open <code>src/App.vue</code> and make it yours.</p>
+      </li>
+      <li>
+        <span class="step-number">2</span>
+        <h2>Push</h2>
+        <p>Push to GitHub. Every push redeploys the app.</p>
+      </li>
+      <li>
+        <span class="step-number">3</span>
+        <h2>Go live</h2>
+        <p><a href="https://www.stackblaze.com/docs/build-deploy/static-sites/domains">Add your own domain</a>, with HTTPS.</p>
+      </li>
+    </ol>
+    <nav class="links">
+      <a href="https://www.stackblaze.com/docs/build-deploy/static-sites">Docs →</a>
+      <a href="https://dashboard.stackblaze.com">Dashboard →</a>
+    </nav>
   </main>
 </template>
-
-<style scoped>
-button {
-  margin-top: 8px;
-  padding: 8px 14px;
-  border: 1px solid var(--border);
-  border-radius: 8px;
-  background: transparent;
-  color: inherit;
-  font: inherit;
-  cursor: pointer;
-}
-</style>
